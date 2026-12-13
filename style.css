@@ -14,6 +14,8 @@
   -webkit-text-size-adjust: 100%;
 }
 
+
+
 a {
   font-weight: 500;
   color: #646cff;
@@ -25,10 +27,9 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  background-color: #FAF7F2;
 }
 
 h1 {
@@ -44,7 +45,9 @@ h1 {
 }
 
 .logo {
-  height: 6em;
+  display: block;
+  width: 100%;
+  height: auto;
   padding: 1.5em;
   will-change: filter;
   transition: filter 300ms;
@@ -83,6 +86,59 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+.duzen h1 {
+  
+  margin: 8px 0;
+  line-height: 1.1;
+  font-weight: 300;
+  font-size: 60px;
+}
+
+.duzen h2 {
+  position: relative;
+  
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 800;
+  font-size: 30px;
+  }
+
+.duzen h3 {
+  position: relative;
+  
+  font-family: cursive;
+  font-weight: 500;
+  font-size: 15px;
+  color: yellow;
+}
+
+.duzen h5 {
+   position: relative;
+  
+  font-weight: 500;
+  font-size: 15px;
+  width: 120px;
+  padding: 10px;
+  border: 0,5px solid black;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-align: center;
+  
+  background-color: #FDC913;
+  color: black;
+}
+
+.proton {
+  display: flex;
+  gap: 24px;
+  justify-content: space-around;
+  top: 24px;
+  color: #1a1a1a;
+}
+
+
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
@@ -93,5 +149,409 @@ button:focus-visible {
   }
   button {
     background-color: #f9f9f9;
+  }
+}
+
+.ust {
+  position: relative;
+}
+
+.yazilar {
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 300px;
+  box-sizing: border-box;
+}
+
+.yazilar h5 {
+  margin: 20px auto;
+}
+
+.duzen h1,
+.duzen h2,
+.duzen h3 {
+  margin: 8px 0;
+
+}
+
+.duzen h5 {
+  margin: 20px auto;
+}
+
+.proton-item p {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.proton-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.alt-kutu {
+  display: flex;
+  gap: 8px;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.sag-buyuk {
+  position: relative;
+  width: 50%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sag-buyuk img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sag-kutu {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+
+
+
+
+.kart-yazi {
+  position: absolute;      
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;  
+  padding: 24px;           
+  display: flex;
+  flex-direction: column;  
+  justify-content: center; 
+  align-items: flex-start; 
+  text-align: left;        
+  color: white;
+}
+
+.kart-yazi button {
+  background-color: white;
+  color: #CE2829;          
+  border-radius: 24px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.kart-yazi h2 {
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 500;
+  margin: 0 0 16px 0;
+}
+
+.sag-ust,
+.sag-alt {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sag-ust img,
+.sag-alt img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sag-ust .kart-yazi h2,
+.sag-alt .kart-yazi h2 {
+  font-size: 22px;
+}
+
+.sag-alt .kart-yazi {
+  color: #292929;
+}
+
+
+.baslik-alani {
+  margin: 48px 0 24px;
+}
+
+.kucuk-baslik {
+  font-family: cursive;
+  color: #CE2829;
+  font-size: 16px;
+  margin: 0;
+}
+
+.baslik-alani h2 {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #292929;
+  margin: 8px 0 0;
+}
+
+.kategori {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.kategori-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background-color: white;
+  color: #292929;
+  border-radius: 24px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.kategori-item img {
+  width: 24px;
+  height: 24px;
+}
+
+.kategori-item.aktif {
+  background-color: white;
+  color: #292929;
+}
+
+.urunler {
+  display: flex;          
+  gap: 16px;
+  max-width: 700px;       
+  margin: 32px auto 0;
+}
+
+.urun {
+  flex: 1;                
+  box-sizing: border-box;
+  background-color: white;
+  color: #292929;         
+  border-radius: 8px;
+  padding: 16px;
+  text-align: left;       
+}
+
+.urun img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;    
+  object-fit: contain;    
+}
+
+.urun-isim {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 16px 0 4px;
+}
+
+.urun-alt {
+  display: flex;
+  justify-content: space-between;  
+  font-size: 12px;
+}
+
+.urun-fiyat {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: left;
+  font-size: 12px;
+}
+
+.footer-icerik {
+  display: flex;
+  gap: 40px;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.footer-sutun {
+  flex: 1;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-bottom: 24px;
+}
+
+.footer-bilgi {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.footer-bilgi img {
+  width: 16px;
+  height: 16px;
+}
+
+.footer-baslik {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+
+.footer-link {
+  margin: 0 0 12px;
+}
+
+.insta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.insta-satir {
+  display: flex;
+  gap: 6px;
+}
+
+.insta-satir img {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.footer-alt {
+  border-top: 1px solid #333;
+}
+
+.footer-alt-icerik {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+@media (max-width: 600px) {
+
+  #app {
+    padding: 0;
+  }
+
+  
+  .logo {
+    height: 640px;
+    object-fit: cover;
+    object-position: bottom;   
+    padding: 0;
+  }
+
+  .yazilar {
+    justify-content: flex-start;   
+    padding: 32px 16px 0;          
+  }
+
+  .duzen h1 {
+    font-size: 48px;               
+  }
+
+  .duzen h3 {
+    display: none;                 
+  }
+
+  
+  .proton {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 16px 24px;
+    padding: 24px 32px;
+  }
+
+  .proton-item {
+    flex: 0 0 calc(50% - 12px);    
+  }
+
+  
+  .alt-kutu {
+    flex-direction: column;
+    max-width: none;
+    margin: 32px 0;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+
+  .sag-buyuk,
+  .sag-kutu {
+    width: 100%;
+  }
+
+  .sag-buyuk {
+    height: 260px;
+  }
+
+  .sag-ust,
+  .sag-alt {
+    flex: none;                    
+    height: 200px;
+  }
+
+  
+  .baslik-alani h2 {
+    font-size: 32px;
+    padding: 0 56px;               
+  }
+
+  .kategori {
+    padding: 0 16px;
+  }
+
+  .kategori-item {
+    width: calc(50% - 6px);        
+    box-sizing: border-box;
+  }
+
+  
+  .urunler {
+    flex-direction: column;
+    max-width: none;
+    margin: 24px 0 0;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+
+  
+  .footer-icerik {
+    flex-direction: column;
+    gap: 32px;
+    max-width: none;
+    padding: 32px 24px;
+    box-sizing: border-box;
+  }
+
+  .footer-sutun {
+    flex: none;
+  }
+
+  .footer-alt-icerik {
+    max-width: none;
+    padding: 20px 24px;
   }
 }
